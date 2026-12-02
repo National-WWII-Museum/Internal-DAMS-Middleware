@@ -27,7 +27,7 @@ PLACEHOLDER_FIELDS = [
     "data.WebUnit_tab",
     "data.WebLocalTerms_tab",
     "data.WebCollectionDescription",
-    "data.Description",
+    "data.WebDescription",
     "data.WebBattleEvent_tab",
     "data.WebGeography_tab",
     "data.SubTopicalSubject_tab",

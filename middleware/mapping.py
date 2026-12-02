@@ -224,7 +224,7 @@ def record_to_staging_row(record):
         # WebTitle of the parent (collection) catalogue record
         "collection_title": _clean(_ref_value(record, "AssParentObjectRef", "WebTitle")),
         "collection_description": _clean(_scalar(record.get("WebCollectionDescription"))),
-        "description": _clean(_scalar(record.get("Description"))),
+        "description": _clean(_scalar(record.get("WebDescription"))),
         "donor_name": _truncate(_scalar(record.get("WebDonorName")), 510),
         "hometown": _truncate(_scalar(record.get("WebHometown")), 510),
         "video_length": _truncate(_scalar(record.get("VidOverallPlayingTime")), 100),
