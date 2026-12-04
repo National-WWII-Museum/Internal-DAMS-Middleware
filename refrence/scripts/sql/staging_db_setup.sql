@@ -125,6 +125,7 @@ BEGIN
         status                  VARCHAR(20)    NOT NULL CONSTRAINT DF_emu_staging_status DEFAULT ('pending'),
 
         tgm                     NVARCHAR(MAX)  NULL,
+        description             NVARCHAR(MAX)  NULL,
 
         CONSTRAINT PK_emu_staging PRIMARY KEY CLUSTERED (irn ASC),
         CONSTRAINT CK_emu_staging_status
